@@ -12,7 +12,6 @@ export default function PrivateLayout({ children }: { children: React.ReactNode 
     if (hydrated && !token) router.replace('/login');
   }, [hydrated, token, router]);
 
-  // Enquanto não hidratou, não renderiza nada (SSR e 1º render do client ficam iguais)
   if (!hydrated) return null;
   if (!token) return null;
 

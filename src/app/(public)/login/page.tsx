@@ -74,7 +74,6 @@ export default function LoginPage() {
           </Button>
         </Stack>
 
-        {/* Aqui entra o "Não tem conta?" */}
         <Box mt={3} textAlign="center">
           <Typography variant="body2" color="text.secondary">
             Não tem conta?{' '}

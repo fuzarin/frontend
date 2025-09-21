@@ -29,7 +29,6 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
   const drawer = (
     <div>
-      {/* cabeçalho do drawer mais compacto */}
       <Toolbar variant="dense">
         <Typography variant="h6" fontWeight={800}>Project</Typography>
       </Toolbar>
@@ -60,7 +59,6 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     <Box sx={{ display: 'flex' }}>
       <CssBaseline />
 
-      {/* AppBar compacto */}
       <AppBar position="fixed" sx={{ zIndex: (t) => t.zIndex.drawer + 1 }}>
         <Toolbar variant="dense">
           <IconButton
@@ -80,7 +78,6 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </Toolbar>
       </AppBar>
 
-      {/* Drawer */}
       <Box component="nav" sx={{ width: { sm: drawerWidth }, flexShrink: { sm: 0 } }}>
         <Drawer
           variant="temporary"
@@ -107,7 +104,6 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </Drawer>
       </Box>
 
-      {/* Conteúdo ocupando a tela toda e com pouca margem */}
       <Box
         component="main"
         sx={{
@@ -119,7 +115,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
           p: { xs: 1, sm: 2 },
         }}
       >
-        {/* espaçador do AppBar compacto */}
+
         <Toolbar variant="dense" />
         {children}
       </Box>

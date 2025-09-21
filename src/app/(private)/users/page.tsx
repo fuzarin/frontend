@@ -18,7 +18,6 @@ export default function UsersPage() {
   const [loading, setLoading] = useState(true);
   const [err, setErr] = useState<string | null>(null);
 
-  // modal de edição
   const [openEdit, setOpenEdit] = useState(false);
   const [editing, setEditing] = useState<User | null>(null);
   const [form, setForm] = useState({ name: '', email: '', password: '' });
@@ -37,7 +36,6 @@ export default function UsersPage() {
     })();
   }, []);
 
-  // abrir modal preenchendo com o usuário
   const openEditDialog = (u: User) => {
     setEditing(u);
     setForm({ name: u.name ?? '', email: u.email ?? '', password: '' });
@@ -84,7 +82,6 @@ export default function UsersPage() {
     }
   };
 
-  // ações do rodapé do modal reutilizável
   const editActions = (
     <>
       <Button onClick={closeEditDialog} disabled={saving}>Cancelar</Button>
